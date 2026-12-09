@@ -1,0 +1,14 @@
+
+{
+  "task": "requirement_generation",
+  "input": {
+    "project_idea": "",
+    "project_constraints": {},
+    "existing_requirements": []
+  },
+  "output": {
+    "result": {},
+    "assumptions": [],
+    "open_questions": []
+  }
+}
